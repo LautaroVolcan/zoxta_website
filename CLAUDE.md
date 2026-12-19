@@ -69,3 +69,4 @@ footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back
 ## Pendientes
 - [ ] Sección de fechas (tour dates) cuando haya fechas confirmadas
 - [ ] Revisar si se quiere selector EN/ES
+- Nota: la versión vieja tenía una bio larga en español (Lobos, Timing Club, Peak System). La actual usa la bio en inglés del docx; los venues de "Played in" salen de esa bio vieja.

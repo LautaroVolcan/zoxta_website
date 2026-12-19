@@ -52,7 +52,7 @@ footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back
 - **Space Grotesk** (500/600/700): títulos, labels, botones. Tracking muy negativo en display (-0.075em a -0.09em).
 - **DM Sans** (400/500): cuerpo.
 - Labels: 10px, mayúsculas, letter-spacing 0.12em, formato "01 / SECCIÓN".
-- Botones: borde 1px, invierten a blanco en hover, flecha ↗.
+- Botones: borde 1px, invierten a blanco en hover, flecha `<svg class="arr">` (no usar el carácter ↗: iOS lo muestra como emoji). Al cambiar styles.css, subir el `?v=` del link en index.html.
 - `.reveal` + IntersectionObserver para fade-in al scrollear. Respeta `prefers-reduced-motion`.
 
 ## Responsive

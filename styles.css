@@ -34,6 +34,9 @@ html { overflow-x: clip; }
 
 img, video, iframe { display: block; max-width: 100%; }
 a { color: inherit; text-decoration: none; }
+
+/* arrow icon (SVG instead of the ↗ character, which iOS renders as an emoji) */
+.arr { display: inline-block; width: 0.72em; height: 0.72em; margin-left: 0.15em; vertical-align: -0.02em; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: square; overflow: visible; }
 ul { list-style: none; }
 
 ::selection { background: var(--fg); color: var(--bg); }
@@ -608,3 +611,4 @@ ul { list-style: none; }
   .about__meta { flex-direction: column; gap: 6px; }
   .player iframe { height: 320px; }
 }
+.btn .arr { margin-left: 0; }

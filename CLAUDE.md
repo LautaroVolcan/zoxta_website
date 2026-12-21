@@ -65,6 +65,7 @@ footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back
 - SoundCloud: `soundcloud.com/zoxtamusic`
 - YouTube: `youtube.com/@zoxtamusic`
 - Booking: `Zoxtabooking@gmail.com`
+- Dominio: `zoxtadj.com` (Squarespace Domains). Archivo `CNAME` en la raíz. DNS: 4 A en @ → 185.199.108-111.153, CNAME www → lautarovolcan.github.io
 
 ## Pendientes
 - [ ] Sección de fechas (tour dates) cuando haya fechas confirmadas

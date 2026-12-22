@@ -38,7 +38,7 @@ section#listen     — 04 / SOUND: 2 embeds SoundCloud (Dark Pleasures Session; 
 section#videos     — 05 / VIDEO: 2 embeds YouTube nocookie (Antrax 199; Rolo B2B Zoxta – Guest Sessions Vol. 37)
 section#rider      — 06 / TECHNICAL: igual al PDF del rider (format, players, mixer, FX, monitoring + nota)
 section#booking    — 07 / CONTACT: mail grande
-footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back to top
+footer             — © ZOXTA, redes, crédito "Designed by Croscat Studio" → lautarovolcan.github.io/croscatstudio, back to top
 ```
 
 ## Sistema de diseño

@@ -10,7 +10,7 @@ La versión actual (dic 2026) reemplaza a la anterior (Cormorant Garamond + marq
 ```
 index.html                    # Única página
 styles.css                    # Todos los estilos
-ZOXTA_TechnicalRider_EN.pdf   # Rider descargable
+ZOXTA_TechnicalRider_2026.pdf # Rider descargable (el botón apunta acá). ZOXTA_TechnicalRider_EN.pdf queda como copia para links viejos. Si se rehace el rider, cambiar el nombre del archivo para evitar caché.
 assets/
   img/
     zoxta-logo.svg            # Logo original vectorizado (potrace desde la captura); usado en header y como título del hero

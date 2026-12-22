@@ -13,7 +13,8 @@ styles.css                    # Todos los estilos
 ZOXTA_TechnicalRider_EN.pdf   # Rider descargable
 assets/
   img/
-    zoxta-logo.png            # Logo blanco, fondo transparente (recortado de captura del celular)
+    zoxta-logo.svg            # Logo original vectorizado (potrace desde la captura); usado en header y como título del hero
+    zoxta-logo.png            # Versión bitmap vieja (sin uso)
     hero-h.jpg / hero-v.jpg   # Posters del video del hero (horizontal / vertical)
     portrait.jpg              # Retrato del About (Fotos Presskit/02)
     g01–g10.jpg               # Galería (1600px lado largo, JPEG q80)
@@ -33,9 +34,10 @@ section#home       — hero 100svh, video de fondo (JS elige hero-h o hero-v seg
 section#about      — 01 / ABOUT: bio + retrato B/N con órbita SVG y 3 tags
 section#live       — 02 / LIVE: "PLAYED IN." filas estilo tour dates + "BOOK ZOXTA"
 section#gallery    — 03 / GALLERY: mosaico fijo de 10 fotos (.p1–.p10), B/N → color en hover
-section#listen     — 04 / SOUND: 2 embeds SoundCloud (Recreo, Let's Rise) + links
-section#rider      — 05 / TECHNICAL: mixer + players + PDF
-section#booking    — 06 / CONTACT: mail grande
+section#listen     — 04 / SOUND: 2 embeds SoundCloud (Dark Pleasures Session; Groove Movement – UNFOLD Promo de Martin Campos)
+section#videos     — 05 / VIDEO: 2 embeds YouTube nocookie (Antrax 199; Rolo B2B Zoxta – Guest Sessions Vol. 37)
+section#rider      — 06 / TECHNICAL: igual al PDF del rider (format, players, mixer, FX, monitoring + nota)
+section#booking    — 07 / CONTACT: mail grande
 footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back to top
 ```
 
@@ -70,4 +72,6 @@ footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back
 ## Pendientes
 - [ ] Sección de fechas (tour dates) cuando haya fechas confirmadas
 - [ ] Revisar si se quiere selector EN/ES
+- Bio: incluye ADE 2026 (presentó UNFOLD). Played in: Lobos = Timing Club, Buenos Aires = Vox Club.
+- La fuente del rider es ZOXTA_TechnicalRider_EN.pdf: si cambia, actualizar web y press kit.
 - Nota: la versión vieja tenía una bio larga en español (Lobos, Timing Club, Peak System). La actual usa la bio en inglés del docx; los venues de "Played in" salen de esa bio vieja.

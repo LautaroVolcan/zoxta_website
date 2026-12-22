@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -21,13 +21,14 @@
   <header class="header" id="header">
     <nav class="nav" aria-label="Primary">
       <a href="#home" class="nav__logo" aria-label="ZOXTA, back to top">
-        <img src="assets/img/zoxta-logo.png" alt="ZOXTA" width="698" height="115">
+        <img src="assets/img/zoxta-logo.svg" alt="ZOXTA" width="658" height="100">
       </a>
       <div class="nav__links" id="navLinks">
         <a href="#about">ABOUT</a>
         <a href="#live">LIVE</a>
         <a href="#gallery">GALLERY</a>
         <a href="#listen">LISTEN</a>
+        <a href="#videos">VIDEOS</a>
         <a href="#rider">RIDER</a>
         <a href="#booking" class="nav__mobile-only">BOOKING</a>
       </div>
@@ -52,7 +53,7 @@
           <span class="label">DJ / HYPNOTIC TECHNO</span>
         </div>
 
-        <h1 class="hero__title">ZOXTA</h1>
+        <h1 class="hero__title"><img src="assets/img/zoxta-logo.svg" alt="ZOXTA" width="658" height="100"></h1>
 
         <div class="hero__bottom">
           <div class="hero__actions">
@@ -78,6 +79,7 @@
           <p>His sound is defined by a combination of hypnotic rhythms, powerful groove-driven basslines and dark atmospheric textures. Moving between Raw, Experimental and Hypnotic Techno, his sets develop through extended breakdowns, intricate percussion and melodic elements, building tension and maintaining a continuous connection with the dancefloor.</p>
           <p>Influenced by artists such as Richie Hawtin, Ben Klock, Fabio Florido and FJAAK, ZOXTA approaches each performance as a journey through different sonic dimensions, balancing intensity, depth and rhythmic progression.</p>
           <p>In 2025, he relocated to Barcelona to further develop his artistic career in Europe, where he founded <strong>UNFOLD</strong>, an independent techno collective and event concept focused on Hypnotic and Raw Techno, with an emphasis on underground sounds and curated musical experiences.</p>
+          <p>In 2026, ZOXTA performed at <strong>Amsterdam Dance Event (ADE)</strong>, where he also presented UNFOLD.</p>
         </div>
         <div class="about__meta">
           <span>ZOXTA / VISUAL ARCHIVE</span>
@@ -110,12 +112,13 @@
 
       <ul class="rows reveal">
         <li class="row"><span class="row__a">01</span><span class="row__b">Barcelona, Spain</span><span class="row__c">City Hall · Detroit Club · The Supermercat · Sala Recreo · Unplug Bar</span><span class="row__d">ES</span></li>
-        <li class="row"><span class="row__a">02</span><span class="row__b">Andorra</span><span class="row__c">The Boss Club</span><span class="row__d">AD</span></li>
-        <li class="row"><span class="row__a">03</span><span class="row__b">Ibiza, Spain</span><span class="row__c">Balearic Islands</span><span class="row__d">ES</span></li>
-        <li class="row"><span class="row__a">04</span><span class="row__b">Mallorca, Spain</span><span class="row__c">Balearic Islands</span><span class="row__d">ES</span></li>
-        <li class="row"><span class="row__a">05</span><span class="row__b">Berlin, Germany</span><span class="row__c">Europe</span><span class="row__d">DE</span></li>
-        <li class="row"><span class="row__a">06</span><span class="row__b">Amsterdam, Netherlands</span><span class="row__c">Europe</span><span class="row__d">NL</span></li>
-        <li class="row"><span class="row__a">07</span><span class="row__b">Lobos, Argentina</span><span class="row__c">Timing Club · Vox Club</span><span class="row__d">AR</span></li>
+        <li class="row"><span class="row__a">02</span><span class="row__b">Amsterdam, Netherlands</span><span class="row__c">Amsterdam Dance Event (ADE) 2026 · UNFOLD showcase</span><span class="row__d">NL</span></li>
+        <li class="row"><span class="row__a">03</span><span class="row__b">Andorra</span><span class="row__c">The Boss Club</span><span class="row__d">AD</span></li>
+        <li class="row"><span class="row__a">04</span><span class="row__b">Ibiza, Spain</span><span class="row__c">Balearic Islands</span><span class="row__d">ES</span></li>
+        <li class="row"><span class="row__a">05</span><span class="row__b">Mallorca, Spain</span><span class="row__c">Balearic Islands</span><span class="row__d">ES</span></li>
+        <li class="row"><span class="row__a">06</span><span class="row__b">Berlin, Germany</span><span class="row__c">Europe</span><span class="row__d">DE</span></li>
+        <li class="row"><span class="row__a">07</span><span class="row__b">Buenos Aires, Argentina</span><span class="row__c">Vox Club</span><span class="row__d">AR</span></li>
+        <li class="row"><span class="row__a">08</span><span class="row__b">Lobos, Argentina</span><span class="row__c">Timing Club</span><span class="row__d">AR</span></li>
       </ul>
 
       <div class="book-strip reveal">
@@ -158,33 +161,66 @@
           <span class="label">04 / SOUND</span>
           <h2 class="h2">LISTEN.</h2>
         </div>
-        <p class="section__intro">Selected sets and playlists. More on SoundCloud and YouTube.</p>
+        <p class="section__intro">Selected sessions. More on SoundCloud.</p>
       </div>
 
       <div class="listen__grid">
         <article class="player reveal">
-          <div class="player__head"><span class="label">01 / PLAYLIST</span><span class="label">SOUNDCLOUD</span></div>
-          <iframe title="ZOXTA — Recreo (SoundCloud playlist)" loading="lazy" allow="autoplay"
-            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2086199061&color=%23ffffff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
+          <div class="player__head"><span class="label">01 / SESSION</span><span class="label">ZOXTA</span></div>
+          <iframe title="Dark Pleasures Session — ZOXTA (SoundCloud)" loading="lazy" allow="autoplay; encrypted-media"
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2123933379&color=%23ffffff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
           <div class="player__foot">
-            <h3 class="h3">RECREO</h3>
-            <a href="https://soundcloud.com/zoxtamusic/sets/recreo" target="_blank" rel="noopener" class="link">OPEN <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
+            <h3 class="h3">DARK PLEASURES SESSION</h3>
+            <a href="https://soundcloud.com/zoxtamusic/dark-pleasures-session-zoxta" target="_blank" rel="noopener" class="link">OPEN <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
           </div>
         </article>
         <article class="player reveal">
-          <div class="player__head"><span class="label">02 / PLAYLIST</span><span class="label">SOUNDCLOUD</span></div>
-          <iframe title="ZOXTA — Let's Rise (SoundCloud playlist)" loading="lazy" allow="autoplay"
-            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2099614735&color=%23ffffff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
+          <div class="player__head"><span class="label">02 / UNFOLD PROMO</span><span class="label">MARTIN CAMPOS</span></div>
+          <iframe title="Groove Movement — UNFOLD Promo Set by Martin Campos (SoundCloud)" loading="lazy" allow="autoplay; encrypted-media"
+            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2375324483&color=%23ffffff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>
           <div class="player__foot">
-            <h3 class="h3">LET'S RISE</h3>
-            <a href="https://soundcloud.com/zoxtamusic/sets/lets-rise" target="_blank" rel="noopener" class="link">OPEN <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
+            <h3 class="h3">GROOVE MOVEMENT — UNFOLD PROMO SET</h3>
+            <a href="https://soundcloud.com/martincamposdj/groove-movement-unfold-promo" target="_blank" rel="noopener" class="link">OPEN <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
           </div>
         </article>
       </div>
 
       <div class="listen__links reveal">
         <a href="https://soundcloud.com/zoxtamusic" target="_blank" rel="noopener" class="btn">ALL TRACKS ON SOUNDCLOUD <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
-        <a href="https://youtube.com/@zoxtamusic" target="_blank" rel="noopener" class="btn">SETS ON YOUTUBE <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
+      </div>
+    </section>
+
+    <!-- 05 / VIDEOS -->
+    <section class="section videos" id="videos">
+      <div class="section__head reveal">
+        <div>
+          <span class="label">05 / VIDEO</span>
+          <h2 class="h2">VIDEOS.</h2>
+        </div>
+        <p class="section__intro">Recorded sets. Watch here or on YouTube.</p>
+      </div>
+
+      <div class="listen__grid">
+        <article class="player reveal">
+          <div class="player__head"><span class="label">01 / SET</span><span class="label">ANTRAX BLN</span></div>
+          <div class="video"><iframe title="ZOXTA — Antrax 199" loading="lazy" src="https://www.youtube-nocookie.com/embed/LicJ3txtRMY?rel=0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="player__foot">
+            <h3 class="h3">ZOXTA — ANTRAX 199</h3>
+            <a href="https://www.youtube.com/watch?v=LicJ3txtRMY" target="_blank" rel="noopener" class="link">YOUTUBE <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
+          </div>
+        </article>
+        <article class="player reveal">
+          <div class="player__head"><span class="label">02 / B2B</span><span class="label">GOOD DJS ONLY</span></div>
+          <div class="video"><iframe title="Rolo B2B Zoxta — Guest Sessions Vol. 37" loading="lazy" src="https://www.youtube-nocookie.com/embed/LDW9m5zWPMw?rel=0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="player__foot">
+            <h3 class="h3">ROLO B2B ZOXTA — GUEST SESSIONS VOL. 37</h3>
+            <a href="https://www.youtube.com/watch?v=LDW9m5zWPMw" target="_blank" rel="noopener" class="link">YOUTUBE <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="listen__links reveal">
+        <a href="https://youtube.com/@zoxtamusic" target="_blank" rel="noopener" class="btn">ZOXTA ON YOUTUBE <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
       </div>
     </section>
 
@@ -192,27 +228,32 @@
     <section class="section rider" id="rider">
       <div class="section__head reveal">
         <div>
-          <span class="label">05 / TECHNICAL</span>
+          <span class="label">06 / TECHNICAL</span>
           <h2 class="h2">RIDER.</h2>
         </div>
-        <p class="section__intro">Booth requirements for every performance.</p>
+        <p class="section__intro">DJ setup and booth requirements. Full document in the PDF.</p>
       </div>
 
       <ul class="rows reveal">
-        <li class="row row--rider"><span class="row__a">MIXER</span><span class="row__b">1× Allen &amp; Heath Xone:92 / Xone:96</span><span class="row__c">or Pioneer DJM-V10</span><span class="row__d">01</span></li>
-        <li class="row row--rider"><span class="row__a">PLAYERS</span><span class="row__b">3× Pioneer CDJ-2000NXS2</span><span class="row__c">or CDJ-3000</span><span class="row__d">03</span></li>
+        <li class="row row--rider"><span class="row__a">FORMAT</span><span class="row__b">CDJs (current main format)</span><span class="row__c">Software compatibility: Traktor</span><span class="row__d">01</span></li>
+        <li class="row row--rider"><span class="row__a">PLAYERS</span><span class="row__b">Pioneer CDJ-2000NXS / NXS2 · CDJ-3000</span><span class="row__c">2, 3 or up to 4 CDJs, subject to club availability</span><span class="row__d">02</span></li>
+        <li class="row row--rider"><span class="row__a">MIXER</span><span class="row__b">Pioneer DJM-900NXS / NXS2 · DJM-A9 · DJM-V10</span><span class="row__c">or Allen &amp; Heath Xone:96 / Xone:92</span><span class="row__d">03</span></li>
+        <li class="row row--rider"><span class="row__a">EFFECTS</span><span class="row__b">Pioneer RMX-1000</span><span class="row__c">Preferred if available</span><span class="row__d">04</span></li>
+        <li class="row row--rider"><span class="row__a">MONITORING</span><span class="row__b">12&quot; or 15&quot; booth monitors</span><span class="row__c">PA with strong low-end and constant pressure</span><span class="row__d">05</span></li>
       </ul>
+
+      <p class="rider__note reveal">All equipment must be in optimal working condition, with proper calibration of CDJs and mixer, and a clear booth return for precise mix control during high-energy techno sets.</p>
 
       <div class="rider__cta reveal">
         <a href="ZOXTA_TechnicalRider_EN.pdf" target="_blank" rel="noopener" class="btn">DOWNLOAD RIDER (PDF) <svg class="arr" viewBox="0 0 10 10" aria-hidden="true"><path d="M2.2 7.8 7.8 2.2M3.4 2.2h4.4v4.4"/></svg></a>
       </div>
     </section>
 
-    <!-- 06 / BOOKING -->
+    <!-- 07 / BOOKING -->
     <section class="section booking" id="booking">
       <div class="section__head reveal">
         <div>
-          <span class="label">06 / WORLDWIDE BOOKING</span>
+          <span class="label">07 / WORLDWIDE BOOKING</span>
           <h2 class="h2">CONTACT.</h2>
         </div>
         <p class="section__intro">Available for club nights, festivals and international appearances.</p>

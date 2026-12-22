@@ -73,5 +73,5 @@ footer             — © ZOXTA, redes, crédito "Web by Lautaro Ferrandi", back
 - [ ] Sección de fechas (tour dates) cuando haya fechas confirmadas
 - [ ] Revisar si se quiere selector EN/ES
 - Bio: incluye ADE 2026 (presentó UNFOLD). Played in: Lobos = Timing Club, Buenos Aires = Vox Club.
-- La fuente del rider es ZOXTA_TechnicalRider_EN.pdf: si cambia, actualizar web y press kit.
+- La fuente del rider es ZOXTA_TechnicalRider_EN.pdf (rediseñado con la estética de la web; HTML fuente en `_src/rider/rider.html`, render con Chrome a A4). Si cambia, actualizar web y press kit.
 - Nota: la versión vieja tenía una bio larga en español (Lobos, Timing Club, Peak System). La actual usa la bio en inglés del docx; los venues de "Played in" salen de esa bio vieja.
